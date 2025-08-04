@@ -1,0 +1,28 @@
+{
+  "name": "drombler-tfx",
+  "version": "0.1.0",
+  "description": "Typescript port of DromblerFX Core API",
+  "main": "build/index.js",
+  "scripts": {
+    "dev": "nodemon build/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fayakun-it-consulting/drombler-fx.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fayakun-it-consulting/drombler-fx/issues"
+  },
+  "homepage": "https://github.com/fayakun-it-consulting/drombler-fx#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "java2typescript": "^1.1.0"
+  }
+}

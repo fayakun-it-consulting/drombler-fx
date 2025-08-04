@@ -66,3 +66,10 @@ hs_err_pid*
 /drombler-fx-core-standard-action-l10n-de/target/
 /javafx-11/target/
 /javafx-8/target/
+
+# NodeJS
+
+dist
+node_modules
+build
+package-lock.json
