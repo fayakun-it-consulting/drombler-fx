@@ -2,7 +2,7 @@
 const fs = require('fs');
 const JavaToTypescriptConverter = require('java2typescript');
 
-function main(){
+export default function (){
 
     let folderRegEx = new RegExp("^dombler-fx-core");
 
